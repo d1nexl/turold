@@ -196,7 +196,7 @@ const cs = {
     concept: "Koncept webu pro ukázku. Penzion TUROLD je smyšlený.",
     rights: "Všechna práva vyhrazena",
     credit: "Web vytvořil",
-    creditAria: "Web vytvořil NovaFlow",
+    creditAria: "Web vytvořil Kodaloop",
     top: "Nahoru",
   },
   booking: {

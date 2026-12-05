@@ -1,6 +1,6 @@
 import type { Dict } from "@/lib/dictionaries";
 import { site } from "@/lib/site";
-import NovaflowCredit from "./NovaflowCredit";
+import KodaloopCredit from "./KodaloopCredit";
 
 /** Dark wine footer: four plain columns and the credit row. */
 export default function Footer({ dict }: { dict: Dict }) {
@@ -52,7 +52,7 @@ export default function Footer({ dict }: { dict: Dict }) {
 
       <div className="wrap flex flex-col items-center justify-between gap-4 border-t border-white/15 py-7 text-[13px] text-white/75 md:flex-row">
         <p>© 2026 TUROLD · {t.concept}</p>
-        <NovaflowCredit by={t.credit} aria={t.creditAria} />
+        <KodaloopCredit by={t.credit} aria={t.creditAria} />
       </div>
     </footer>
   );

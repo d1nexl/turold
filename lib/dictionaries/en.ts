@@ -198,7 +198,7 @@ const en: Dict = {
     concept: "A website concept for demonstration. TUROLD guesthouse is fictional.",
     rights: "All rights reserved",
     credit: "Website by",
-    creditAria: "Website by NovaFlow",
+    creditAria: "Website by Kodaloop",
     top: "Back to top",
   },
   booking: {
